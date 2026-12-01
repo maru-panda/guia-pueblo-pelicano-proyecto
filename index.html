@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de Pueblo Pelícano | Stardew Valley</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 1. ENCABEZADO (HEADER) -->
+  <header class="header" id="top">
+    <div class="header-contenedor">
+      <h1 class="logo">🌻 Pueblo Pelícano</h1>
+
+      <button class="btn-menu" id="btn-menu" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-lista">
+          <li><a href="#inicio">Estaciones</a></li>
+          <li><a href="#api-cultivos">Almanaque</a></li>
+          <li><a href="#contacto">Boletín</a></li>
+          <li><a href="#footer">Info</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="seccion seccion-hero">
+      <div class="contenedor">
+        <h2>Bienvenido a tu guía de Stardew Valley</h2>
+        <p class="intro">
+          Organizá tu granja en el Valle, planificá tus cosechas según la temporada y conocé los mejores recursos de Pueblo Pelícano.
+        </p>
+
+        <div class="grid-estaciones">
+          <article class="card-estacion">
+            <h3>🌸 Primavera</h3>
+            <p>Ideal para comenzar. Cultivos rápidos como chirivías, papas y fresas en el Festival del Huevo.</p>
+          </article>
+          <article class="card-estacion">
+            <h3>☀️ Verano</h3>
+            <p>La temporada más rentable: arándanos, melones y carambolas llenan los cofres de oro.</p>
+          </article>
+          <article class="card-estacion">
+            <h3>🍂 Otoño</h3>
+            <p>Tiempo de calabazas, grosellas y preparativos antes de que llegue el frío.</p>
+          </article>
+          <article class="card-estacion">
+            <h3>❄️ Invierno</h3>
+            <p>Momento perfecto para mejorar herramientas, explorar las minas y pescar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="api-cultivos" class="seccion seccion-api">
+      <div class="contenedor">
+        <h2>Almanaque Dinámico del Valle</h2>
+
+        <div class="controles-api">
+          <button id="btn-cultivos" class="btn btn-primario" type="button">🌱 Cultivos</button>
+          <button id="btn-aldeanos" class="btn btn-secundario" type="button">🧑‍🌾 Aldeanos</button>
+          <button id="btn-clima" class="btn btn-primario" type="button">🌦️ Clima del Valle</button>
+          <button id="btn-recargar" class="btn" type="button">🔄 Actualizar</button>
+        </div>
+
+        <p id="estado-api" class="estado-mensaje">Cargando información...</p>
+
+        <div id="contenedor-tarjetas" class="grid-tarjetas"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion seccion-form">
+      <div class="contenedor">
+        <h2>Suscribite al Boletín de la Granja</h2>
+        <p>Recibí consejos de temporada, recordatorios de cumpleaños de aldeanos y noticias del valle.</p>
+
+        <form id="form-boletin" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre del granjero/a *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej: Robin">
+            <small class="error-msg" id="error-nombre"></small>
+          </div>
+
+          <div class="campo">
+            <label for="email">Correo electrónico *</label>
+            <input type="email" id="email" name="email" placeholder="granjero@stardew.com">
+            <small class="error-msg" id="error-email"></small>
+          </div>
+
+          <div class="campo">
+            <label for="password">Contraseña (mínimo 8 caracteres) *</label>
+            <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres">
+            <small class="error-msg" id="error-password"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primario">Enviar</button>
+          <p id="mensaje-exito" class="exito-mensaje"></p>
+        </form>
+          </div>
+
+          <button type="submit" class="btn btn-primario">Unirme al Boletín</button>
+          <p id="mensaje-exito" class="exito-mensaje"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="contenedor footer-contenido">
+      <div>
+        <p><strong>Guía de Pueblo Pelícano</strong> — Proyecto Final JavaScript</p>
+        <p>Creado por: <strong>Maury Rincones</strong> | Contacto: mauryrincones@gmail.com</p>
+      </div>
+
+      <div class="footer-enlaces">
+        <a href="#inicio">Estaciones</a>
+        <a href="#api-cultivos">Almanaque</a>
+        <a href="#contacto">Boletín</a>
+      </div>
+
+      <button id="btn-subir" class="btn btn-secundario">↑ Volver arriba</button>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
